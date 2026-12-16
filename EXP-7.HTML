@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShopEasy</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+            margin: 20px;
+            padding: 20px;
+        }
+
+        .container {
+            width: 90%;
+            border: 1px solid black;
+            padding: 10px;
+            margin: auto;
+            height: 330px;
+        }
+
+        h2 {
+            background-color: #292d32;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin: 5px 0;
+        }
+
+        .product {
+            width: 280px;
+            margin: 20px auto;
+            padding: 10px;
+        }
+
+        .image {
+            height: 145px;
+            border: 1px solid #ddd;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .tshirt {
+            width: 140px;
+            height: 140px;
+            background-color: #006b45;
+            clip-path: polygon(
+                20% 0, 0 15%, 15% 35%,
+                25% 30%, 25% 100%,
+                75% 100%, 75% 30%,
+                85% 35%, 100% 15%, 80% 0
+            );
+        }
+
+        h3 {
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        p {
+            font-size: 11px;
+            color: gray;
+            margin: 5px 0;
+        }
+
+        .price {
+            color: green;
+            font-weight: bold;
+            margin: 10px 0;
+            font-size: 13px;
+        }
+
+        .old-price {
+            color: gray;
+            text-decoration: line-through;
+            font-weight: normal;
+            margin-left: 8px;
+        }
+
+        button {
+            width: 100%;
+            background-color: #1674d1;
+            color: white;
+            padding: 9px;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkblue;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>ShopEasy</h2>
+
+        <div class="product">
+
+            <div class="image">
+                <div class="tshirt"></div>
+            </div>
+
+            <h3>Classic Cotton T-Shirt</h3>
+
+            <p>
+                Soft, breathable cotton.
+                Regular fit. Available in multiple colors.
+            </p>
+
+            <div class="price">
+                ₹799
+                <span class="old-price">₹1,199</span>
+            </div>
+
+            <button>Add to Cart</button>
+
+        </div>
+
+    </div>
+<footer>
+<b>Name:Shikha Rajput</b><br>
+<b>Addmission no:2026B15310489</b>
+</footer>
+</body>
+</html>
